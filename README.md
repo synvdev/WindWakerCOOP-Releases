@@ -12,7 +12,7 @@ others' Links, with their animations, equipment and tunic colour, and the world 
   own ending, heart container and exit;
 - carried and broken objects, pigs, cut grass and bushes.
 
-**v1.0.6 is the current release** (v1.0.0 was the first official one). It is not bug-free: back up your save, and
+**v1.0.7 is the current release** (v1.0.0 was the first official one). It is not bug-free: back up your save, and
 please report what you find (see "Reporting a bug").
 
 Downloads are on the **[Releases](../../releases)** page. This repository holds only this README, the license and the
@@ -22,7 +22,8 @@ release files. It contains no game.
 
 | Release | What it is | Co-op protocol |
 |---|---|---|
-| **1.0.6** | **The current release.** No more crashes in story cutscenes after the Forsaken Fortress; Fire Mountain and Ice Ring Isle work with Catch Up and Go to; Triforce Charts and the Ghost Ship shared; friends' own faces, bomb fuses and Swift Sail. | **5** |
+| **1.0.7** | **The current release.** No more needless Catch Ups from Medli's and Makar's hints in the Stuck? panel; rejoining after a dropped connection matches the room's switches; friends' Hookshot chain and Grappling Hook rope; the ending checked to the title screen. | **5** |
+| 1.0.6 | No more crashes in story cutscenes after the Forsaken Fortress; Fire Mountain and Ice Ring Isle work with Catch Up and Go to; Triforce Charts and the Ghost Ship shared; friends' own faces, bomb fuses and Swift Sail. | 5 |
 | 1.0.5 | Hear your friends, see what they hold and where they are on the map; fixes from the v1.0.4 session (same chest, overflow disconnects, Tower of the Gods statues and scale); Earth and Wind Temples prepared; a mods indicator. | 5 |
 | 1.0.4 | The next stretch of the adventure is the same for everyone: camera scenes stay with the player who caused them, Tower of the Gods statues, Forbidden Woods, Wind and Earth Temple puzzles, the volcano countdown for every player, crates, doors and treasure shared, friends' sails. | 5 |
 | 1.0.3 | The world looks the same for everyone: obstacles break with their effect, rope bridges and floor buttons are shared, a Save now prompt when the host quits, Stuck? in plain words. | 5 |
@@ -34,16 +35,16 @@ release files. It contains no game.
 | 0.5.0-coop.4 (Alpha) | The first public Alpha. Kept for history. | 4 |
 
 **Everyone in a game must use exactly the same release.** A different release is refused by the host as a
-"different game build", even when the protocol number is the same, as for 1.0.5 and 1.0.6. The launcher
+"different game build", even when the protocol number is the same, as for 1.0.6 and 1.0.7. The launcher
 shows the release and the protocol on its **Install** tab.
 
 **Already playing?**
-- **1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1 or 1.0.0:** open the launcher's **Updates** tab and press **Install**. Your game files, saves and settings stay
+- **1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1 or 1.0.0:** open the launcher's **Updates** tab and press **Install**. Your game files, saves and settings stay
   (see "Updates" below).
 - **0.5.0-coop.6:** open the launcher's **Updates** tab and press **Install**. Your game files, saves and settings stay
   (see "Updates" below).
 - **0.5.0-coop.4 or 0.5.0-coop.5:** update the same way, then press **Settings > Run game setup / repair once**. Or
-  make a fresh install of 1.0.6 into a new folder (see "First-time setup") and copy your old folder's `data\save` into
+  make a fresh install of 1.0.7 into a new folder (see "First-time setup") and copy your old folder's `data\save` into
   the new folder's `data`, with the game closed.
 
 ## What you need
@@ -68,7 +69,7 @@ changed.
 
 ## First-time setup
 
-1. **Download** `WindWakerCOOP-PC-1.0.6-windows-x86_64.zip` from the [Releases](../../releases) page. You do
+1. **Download** `WindWakerCOOP-PC-1.0.7-windows-x86_64.zip` from the [Releases](../../releases) page. You do
    not need the `-source.zip`: that is the source code.
 2. **Unzip** the whole zip into a new, empty folder of its own, for example `C:\Games\WindWakerCOOP`. Do not use
    `Program Files`, a network drive, or another release's folder.
@@ -250,11 +251,11 @@ as a **Debug** tab in the game's Settings. It acts on **your game only** (except
 | It connects but looks jerky | Internet latency. A wired connection, and no big downloads in the background, help. |
 | Setup fails / the game does not start | Use **Settings > Run game setup / repair**. Check that your game is the USA Wii U version. Update your graphics driver. |
 
-## Known limitations (1.0.6)
+## Known limitations (1.0.7)
 
-- **After the final credits,** the game may stay on the sailing scene without returning to the title screen or making
-  the Second Quest save. Close the game there; your saves from before the final battle are not affected.
-- **Testing:** 1.0.6 was tested with up to four players on one PC, plus internet sessions with 1.0.0 to 1.0.5, in automated tests and in hands-on sessions through
+- **The ending** plays to the title screen. The Second Quest save made after the credits has not been tested yet, so
+  keep a backup of your save from before the final battle.
+- **Testing:** 1.0.7 was tested with up to four players on one PC, plus internet sessions with 1.0.0 to 1.0.6, in automated tests and in hands-on sessions through
   every main boss. Play on separate PCs over the internet, and complete campaigns from start to finish, still need more
   testing. Further fixes may come as updates.
 - **Bosses:** each player fights the boss in their own game. Hits, health, phases and the defeat are shared; the
